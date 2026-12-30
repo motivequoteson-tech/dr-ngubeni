@@ -101,11 +101,10 @@ footer{padding-bottom:90px}
 </main>
 <footer><div class="wrap"><div class="split"><div><h3>Dr Ngubeni</h3><p>General practitioner</p></div><div><h3>Quick links</h3><a href="#about">About</a><a href="#services">Services</a><a href="#visit">Contact</a></div><div><h3>Find us</h3><p>Sontonga Mall, Katlehong</p></div></div>© 2027 Dr Ngubeni</div></footer>
 <div id="ecg" aria-hidden="true"><svg viewBox="0 0 2400 200" preserveAspectRatio="none"><path d="M0 100 L60 100 Q75 85 90 100 L105 112 L120 20 L140 175 L155 100 L210 100 Q240 65 270 100 L460 100 Q475 85 490 100 L505 112 L520 20 L540 175 L555 100 L610 100 Q640 65 670 100 L860 100 Q875 85 890 100 L905 112 L920 20 L940 175 L955 100 L1010 100 Q1040 65 1070 100 L1260 100 Q1275 85 1290 100 L1305 112 L1320 20 L1340 175 L1355 100 L1410 100 Q1440 65 1470 100 L1660 100 Q1675 85 1690 100 L1705 112 L1720 20 L1740 175 L1755 100 L1810 100 Q1840 65 1870 100 L2060 100 Q2075 85 2090 100 L2105 112 L2120 20 L2140 175 L2155 100 L2210 100 Q2240 65 2270 100 L2400 100"/></svg></div><button id="snd" type="button" aria-pressed="false">Sound off</button><script>
-(()=>{const b=document.getElementById('snd');let ac,t,on=false;
-function beep(){if(!on)return;const o=ac.createOscillator(),g=ac.createGain(),n=ac.currentTime;o.frequency.value=880;g.gain.setValueAtTime(.08,n);g.gain.exponentialRampToValueAtTime(.001,n+.12);o.connect(g).connect(ac.destination);o.start(n);o.stop(n+.13);next()}
-function next(){const a=document.querySelector('#ecg svg').getAnimations?.()[0];const w=a?(2700-(a.currentTime%1500))%1500:1500;t=setTimeout(beep,w<200?w+1500:w)}
-b.onclick=()=>{on=!on;b.textContent=on?'Sound on':'Sound off';b.setAttribute('aria-pressed',on);clearTimeout(t);if(on){ac=ac||new(window.AudioContext||window.webkitAudioContext)();ac.resume();next()}};
-document.addEventListener('visibilitychange',()=>{clearTimeout(t);if(on&&!document.hidden)next()})})();
+(()=>{const b=document.getElementById('snd'),a=new Audio('audio/heartbeat.mp3');a.loop=true;let on=false;
+const show=()=>{b.textContent=on?'Sound on':'Sound off';b.setAttribute('aria-pressed',on)};
+b.onclick=()=>{on=!on;show();if(on)a.play().catch(()=>{on=false;show()});else a.pause()};
+document.addEventListener('visibilitychange',()=>{if(on)document.hidden?a.pause():a.play().catch(()=>{})})})();
 </script>
 </body>
 </html>
