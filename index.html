@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dr Ngubeni | General Practitioner in Katlehong</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f7faf9;--card:#fff;--ink:#12302c;--brand:#0b5d51;--on:#fff;--sun:#ffc53d;--sunink:#1d2420;--line:#cfe0db;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0e1d1a;--card:#152925;--ink:#e6f2ee;--line:#2b463f}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0e1d1a;--card:#152925;--ink:#e6f2ee;--line:#2b463f}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;margin:0 0 .5em}
+h1{font-size:clamp(2.4rem,7vw,4.6rem);font-weight:800}h2{font-size:clamp(1.7rem,4vw,2.5rem)}h3{font-size:1.2rem;margin-bottom:.2em}
+.wrap{max-width:1040px;margin:auto;padding:0 20px}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:18px 0}
+nav a{color:var(--ink);text-decoration:none;margin-right:18px}nav strong{font-size:1.25rem}
+.hero,.book{background:var(--brand);color:var(--on)}
+.hero{padding:72px 0;border-bottom:14px solid var(--sun)}
+.hero p{max-width:34em;font-size:1.15rem}
+.btn{display:inline-block;background:var(--sun);color:var(--sunink);font-weight:600;padding:14px 28px;border-radius:8px;text-decoration:none;margin:12px 12px 0 0}
+a:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+section{padding:56px 0}
+.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));column-gap:36px}
+.list div{border-top:2px solid var(--line);padding:18px 0}.list p{margin:0}
+.visit{background:var(--card)}
+.book{text-align:center}.book p{margin:0 auto;max-width:36em}
+footer{padding:32px 0;font-size:.95rem}
+
+.top{background:var(--brand);color:#fff;font-size:.9rem;text-align:center;padding:7px 16px}
+header{background:var(--card);box-shadow:0 2px 16px #0001}
+nav{align-items:center}nav strong{font-family:"Bricolage Grotesque",sans-serif;color:var(--ink)}
+nav .btn{margin:0;padding:9px 18px}
+.hero{background:linear-gradient(115deg,#083f37,#0f7563);border:0;padding:0;overflow:hidden}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:48px;align-items:center}
+.hero .split{padding-top:64px;padding-bottom:64px}
+.art{min-height:360px;border-radius:200px 200px 16px 16px;background:#dcefe9;color:#0b5d51;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;border:8px solid var(--sun)}
+.art svg{width:55%;max-width:220px}.art span{font-size:.85rem}
+.center{text-align:center}.center>p{max-width:40em;margin-inline:auto}
+.list{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:22px;margin-top:32px;text-align:center}
+.list div{background:var(--card);border:0;border-bottom:5px solid var(--sun);border-radius:14px;padding:28px 22px;box-shadow:0 8px 28px #0b5d5118}
+.list i{display:grid;place-items:center;width:68px;height:68px;margin:0 auto 14px;border-radius:50%;background:#dcefe9;font-size:1.9rem;font-style:normal}
+.band{background:var(--card)}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:0;list-style:none}
+.feat li{border:1px solid var(--line);border-radius:10px;padding:14px;font-weight:600}
+.note{background:var(--brand);color:#fff;text-align:center}.note p{max-width:38em;margin:auto;font-size:1.25rem}
+.tips article{background:var(--card);border-top:6px solid var(--brand);border-radius:12px;padding:22px;text-align:left}
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:22px;margin-top:28px}
+.book{background:var(--sun);color:var(--sunink)}.book .btn{background:#083f37;color:#fff}
+footer{background:#08302a;color:#e6f2ee;padding:48px 0 24px}footer a{color:inherit;display:block}
+footer .split{align-items:start;gap:24px;margin-bottom:24px}
+/* futuristic glass */
+:root:root:root{color-scheme:dark;--bg:#04121f;--ink:#eafcff;--card:#ffffff0d;--line:#ffffff33;--brand:#0a3b4a;--sun:#4dfbe0;--sunink:#03201c}
+body{background:radial-gradient(circle at 10% 15%,#0fd9c080,transparent 35%),radial-gradient(circle at 90% 40%,#5b6cff80,transparent 38%),radial-gradient(circle at 30% 85%,#c04dff55,transparent 35%),#04121f;background-attachment:fixed}
+.hero,.band,.note,.book,footer,header,.top{background:transparent;color:var(--ink);box-shadow:none}
+nav strong,.list i,.art{color:var(--sun)}
+.hero>.wrap,section.wrap,section:not(.wrap)>.wrap,header>.wrap,footer>.wrap,.list div,.tips article,.feat li,.art{background:linear-gradient(135deg,#ffffff1f,#ffffff05);border:1px solid #ffffff40;backdrop-filter:blur(14px) saturate(160%);-webkit-backdrop-filter:blur(14px) saturate(160%);box-shadow:inset 0 1px 0 #ffffff55,0 20px 50px #0006}
+.hero>.wrap,section.wrap,section>.wrap{border-radius:28px;padding:44px 28px;width:calc(100% - 24px)}
+section{padding:20px 0}section.wrap{margin-block:24px}.hero{padding-top:20px}
+header>.wrap{border-radius:20px;width:calc(100% - 24px)}footer>.wrap{border-radius:24px;padding:28px;width:calc(100% - 24px)}
+.art{border:1px solid #4dfbe0aa;border-radius:200px 200px 24px 24px}.list i{background:#4dfbe022;box-shadow:0 0 24px #4dfbe066}
+.btn,.book .btn{background:var(--sun);color:var(--sunink);border-radius:40px;box-shadow:0 0 28px #4dfbe088}
+h1{text-shadow:0 0 30px #4dfbe066}
+@keyframes wiggle{0%,70%,100%{transform:rotate(0)}74%{transform:rotate(-8deg)}78%{transform:rotate(7deg)}82%{transform:rotate(-5deg)}86%{transform:rotate(3deg)}90%{transform:rotate(0)}}
+@keyframes shake{25%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}75%{transform:rotate(-1deg)}}
+.list i,.hero .btn,.book .btn{animation:wiggle 3.5s ease-in-out infinite}
+.list div:hover,.tips article:hover,.feat li:hover,.list div:active,.tips article:active{animation:shake .5s ease-in-out}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<div class="top">Sontonga Mall, Katlehong. In an emergency call 112 or 10177.</div>
+<header><div class="wrap"><nav><strong>✚ Dr Ngubeni</strong><span><a href="#about">About</a><a href="#services">Services</a><a href="#tips">Health tips</a><a href="#visit">Contact</a></span><a class="btn" href="#book">Book a visit</a></nav></div></header>
+<main>
+<div class="hero"><div class="wrap split"><div><h1>Caring family practice in Katlehong</h1><p>General practice care for you and your family at Sontonga Mall.</p><a class="btn" href="https://healthapp.discovery.co.za/" target="_blank" rel="noopener">Start a consultation</a></div><div class="art" role="img" aria-label="Hero photo goes here"><svg viewBox="0 0 200 220" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"><circle cx="100" cy="62" r="34"/><path d="M36 206v-42c0-32 26-52 64-52s64 20 64 52v42M72 118v34a20 20 0 0 0 40 0M128 118v46"/><circle cx="128" cy="174" r="10"/></svg><span>Hero photo goes here</span></div></div></div>
+<section id="about" class="wrap split"><div class="art" role="img" aria-label="Doctor’s photo goes here"><svg viewBox="0 0 200 220" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"><circle cx="100" cy="62" r="34"/><path d="M36 206v-42c0-32 26-52 64-52s64 20 64 52v42M72 118v34a20 20 0 0 0 40 0M128 118v46"/><circle cx="128" cy="174" r="10"/></svg><span>Doctor’s photo goes here</span></div><div><h2>Welcome to Dr Ngubeni’s practice</h2><p>Dr Ngubeni is a general practitioner seeing patients at Sontonga Mall. Bring your questions about a new illness, an ongoing condition or your general health.</p><ul class="feat"><li>General practitioner</li><li>Family care</li><li>Chronic care</li><li>Health screening</li></ul></div></section>
+<section id="services" class="wrap center"><h2>Our services</h2><p>Everyday and ongoing care for children and adults.</p><div class="list">
+<div><i aria-hidden="true">🩺</i><h3>General consultations</h3><p>Colds, flu, infections, pain and other everyday concerns.</p></div>
+<div><i aria-hidden="true">❤️</i><h3>Chronic care</h3><p>Ongoing care for blood pressure, diabetes and asthma.</p></div>
+<div><i aria-hidden="true">🧒</i><h3>Children’s health</h3><p>Check-ups and treatment for common childhood illnesses.</p></div>
+<div><i aria-hidden="true">👥</i><h3>Women’s and men’s health</h3><p>Screening, family planning and health advice.</p></div>
+<div><i aria-hidden="true">🔬</i><h3>Health screening</h3><p>Blood pressure, blood sugar and cholesterol checks.</p></div>
+<div><i aria-hidden="true">📋</i><h3>Medical certificates</h3><p>Issued after a consultation, where clinically appropriate.</p></div>
+</div>
+</section>
+<section class="band"><div class="wrap split"><div><h2>Here to look after your health</h2><p>Book a visit for check-ups, screening or follow-up of a long-term condition. Bring your ID, medical aid card and any medicines you take.</p><a class="btn" href="#book">Book a visit</a></div><div class="art" role="img" aria-label="Practice photo goes here"><svg viewBox="0 0 200 220" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"><circle cx="100" cy="62" r="34"/><path d="M36 206v-42c0-32 26-52 64-52s64 20 64 52v42M72 118v34a20 20 0 0 0 40 0M128 118v46"/><circle cx="128" cy="174" r="10"/></svg><span>Practice photo goes here</span></div></div></section>
+<section class="note"><div class="wrap"><h2>Doctor’s note</h2><p>A short personal message from Dr Ngubeni will go here.</p></div></section>
+<section id="tips" class="wrap center"><h2>Health tips</h2><div class="tips"><article><h3>Know your blood pressure</h3><p>High blood pressure often has no symptoms. Have it checked regularly.</p></article><article><h3>Keep taking chronic medicine</h3><p>Don’t stop because you feel well. Speak to your doctor first.</p></article><article><h3>Children with fever</h3><p>A baby under 3 months with a fever needs a doctor straight away.</p></article></div></section>
+<section id="visit" class="band"><div class="wrap center"><h2>Visit us</h2><p>Sontonga Mall, Katlehong<br>Shop number: to be added<br>Phone: to be added<br>Consulting hours: to be added</p></div></section>
+<section id="book" class="book"><div class="wrap"><h2>Book an appointment</h2><p>Discovery Health members can book through the Discovery Health app.</p><a class="btn" href="https://healthapp.discovery.co.za/" target="_blank" rel="noopener">Book an appointment</a></div></section>
+</main>
+<footer><div class="wrap"><div class="split"><div><h3>Dr Ngubeni</h3><p>General practitioner</p></div><div><h3>Quick links</h3><a href="#about">About</a><a href="#services">Services</a><a href="#visit">Contact</a></div><div><h3>Find us</h3><p>Sontonga Mall, Katlehong</p></div></div>© 2027 Dr Ngubeni</div></footer>
+</body>
+</html>
